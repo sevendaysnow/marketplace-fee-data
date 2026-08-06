@@ -1,0 +1,59 @@
+{
+  "id": "depop",
+  "platform": "Depop",
+  "kind": "marketplace",
+  "country": "US",
+  "currency": "USD",
+  "fees": [
+    {
+      "key": "feePct",
+      "label": "Selling fee",
+      "type": "percent",
+      "value": 10,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/depop-fee-calculator"
+    },
+    {
+      "key": "paymentPct",
+      "label": "Payment processing",
+      "type": "percent",
+      "value": 3.3,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/depop-fee-calculator"
+    },
+    {
+      "key": "paymentFixed",
+      "label": "Processing fixed fee",
+      "type": "usd",
+      "value": 0.45,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/depop-fee-calculator"
+    }
+  ],
+  "officialSource": null,
+  "officialSourceNote": "Depop Help Centre → fees articles (restructured 2024+; volatile)",
+  "lastReviewed": "2026-07-30",
+  "calculators": [
+    "https://www.sellerscalc.com/depop-fee-calculator"
+  ],
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": {
+    "required": true,
+    "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+    "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+    "url": "https://www.sellerscalc.com"
+  },
+  "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+}

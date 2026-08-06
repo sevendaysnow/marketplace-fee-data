@@ -1,0 +1,59 @@
+{
+  "id": "whatnot",
+  "platform": "Whatnot",
+  "kind": "marketplace",
+  "country": "US",
+  "currency": "USD",
+  "fees": [
+    {
+      "key": "commissionPct",
+      "label": "Commission",
+      "type": "percent",
+      "value": 8,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": "8% most; 5% electronics, 4% coins",
+      "calculator": "https://www.sellerscalc.com/whatnot-fee-calculator"
+    },
+    {
+      "key": "paymentPct",
+      "label": "Payment processing",
+      "type": "percent",
+      "value": 2.9,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/whatnot-fee-calculator"
+    },
+    {
+      "key": "paymentFixed",
+      "label": "Processing fixed fee",
+      "type": "usd",
+      "value": 0.3,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/whatnot-fee-calculator"
+    }
+  ],
+  "officialSource": null,
+  "officialSourceNote": "Whatnot Help Center → seller fees",
+  "lastReviewed": "2026-07-30",
+  "calculators": [
+    "https://www.sellerscalc.com/whatnot-fee-calculator"
+  ],
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": {
+    "required": true,
+    "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+    "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+    "url": "https://www.sellerscalc.com"
+  },
+  "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+}

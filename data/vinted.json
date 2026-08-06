@@ -1,0 +1,48 @@
+{
+  "id": "vinted",
+  "platform": "Vinted",
+  "kind": "marketplace",
+  "country": "US",
+  "currency": "USD",
+  "fees": [
+    {
+      "key": "buyerPct",
+      "label": "Buyer protection",
+      "type": "percent",
+      "value": 5,
+      "role": "charge",
+      "payer": "buyer",
+      "basis": null,
+      "note": "~5% of price",
+      "calculator": "https://www.sellerscalc.com/vinted-fee-calculator"
+    },
+    {
+      "key": "buyerFixed",
+      "label": "Buyer protection fixed",
+      "type": "usd",
+      "value": 0.7,
+      "role": "charge",
+      "payer": "buyer",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/vinted-fee-calculator"
+    }
+  ],
+  "officialSource": null,
+  "officialSourceNote": "Vinted Help → Buyer Protection fee (sellers pay no selling fee)",
+  "lastReviewed": "2026-07-30",
+  "calculators": [
+    "https://www.sellerscalc.com/vinted-fee-calculator"
+  ],
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": {
+    "required": true,
+    "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+    "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+    "url": "https://www.sellerscalc.com"
+  },
+  "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+}

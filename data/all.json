@@ -1,0 +1,1194 @@
+{
+  "name": "SellersCalc e-commerce fee data",
+  "description": "Marketplace and payment-processor fee schedules (US) as machine-readable JSON, maintained alongside the calculators at https://www.sellerscalc.com",
+  "lastReviewed": "2026-07-30",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": {
+    "required": true,
+    "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+    "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+    "url": "https://www.sellerscalc.com"
+  },
+  "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only.",
+  "platforms": [
+    {
+      "id": "amazon",
+      "platform": "Amazon",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "referralPct",
+          "label": "Referral fee rate",
+          "type": "percent",
+          "value": 15,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "15% most categories",
+          "calculator": "https://www.sellerscalc.com/amazon-referral-fee-calculator"
+        },
+        {
+          "key": "fbaFee",
+          "label": "FBA fulfillment fee",
+          "type": "usd",
+          "value": 3.22,
+          "role": "charge",
+          "payer": "seller",
+          "basis": "per unit",
+          "note": "per unit, by size tier",
+          "calculator": "https://www.sellerscalc.com/amazon-fba-fee-calculator"
+        },
+        {
+          "key": "monthlyRate",
+          "label": "Storage rate",
+          "type": "usd",
+          "value": 0.78,
+          "role": "charge",
+          "payer": "seller",
+          "basis": "per cubic foot per month",
+          "note": "standard-size, Jan–Sep; Q4 runs higher",
+          "calculator": "https://www.sellerscalc.com/amazon-storage-fee-calculator"
+        },
+        {
+          "key": "surchargeRate",
+          "label": "Surcharge rate",
+          "type": "usd",
+          "value": 6.9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": "per cubic foot per month",
+          "note": "aged-inventory surcharge at 365+ days; tiers start at 181 days",
+          "calculator": "https://www.sellerscalc.com/amazon-long-term-storage-fee-calculator"
+        },
+        {
+          "key": "perUnitMin",
+          "label": "Per-unit minimum",
+          "type": "usd",
+          "value": 0.15,
+          "role": "minimum",
+          "payer": "seller",
+          "basis": "per unit per month",
+          "note": "per-unit minimum in the 365+ day tier",
+          "calculator": "https://www.sellerscalc.com/amazon-long-term-storage-fee-calculator"
+        }
+      ],
+      "officialSource": "https://sell.amazon.com/pricing",
+      "officialSourceNote": "Storage and aged-inventory rates: Seller Central fee schedules",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/amazon-referral-fee-calculator",
+        "https://www.sellerscalc.com/amazon-fba-fee-calculator",
+        "https://www.sellerscalc.com/amazon-storage-fee-calculator",
+        "https://www.sellerscalc.com/amazon-long-term-storage-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "ebay",
+      "platform": "eBay",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "fvfPct",
+          "label": "Final value fee",
+          "type": "percent",
+          "value": 13.25,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "13.25% most categories",
+          "calculator": "https://www.sellerscalc.com/ebay-fee-calculator"
+        },
+        {
+          "key": "fixedFee",
+          "label": "Per-order fee",
+          "type": "usd",
+          "value": 0.3,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/ebay-fee-calculator"
+        }
+      ],
+      "officialSource": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees",
+      "officialSourceNote": null,
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/ebay-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "etsy",
+      "platform": "Etsy",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "transactionPct",
+          "label": "Transaction fee",
+          "type": "percent",
+          "value": 6.5,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/etsy-fee-calculator"
+        },
+        {
+          "key": "paymentPct",
+          "label": "Payment processing",
+          "type": "percent",
+          "value": 3,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/etsy-fee-calculator"
+        },
+        {
+          "key": "paymentFixed",
+          "label": "Payment fixed fee",
+          "type": "usd",
+          "value": 0.25,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/etsy-fee-calculator"
+        },
+        {
+          "key": "listingFee",
+          "label": "Listing fee",
+          "type": "usd",
+          "value": 0.2,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/etsy-fee-calculator"
+        }
+      ],
+      "officialSource": "https://www.etsy.com/legal/fees",
+      "officialSourceNote": null,
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/etsy-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "walmart",
+      "platform": "Walmart Marketplace",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "referralPct",
+          "label": "Referral fee rate",
+          "type": "percent",
+          "value": 15,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "15% most categories",
+          "calculator": "https://www.sellerscalc.com/walmart-fee-calculator"
+        }
+      ],
+      "officialSource": "https://marketplace.walmart.com",
+      "officialSourceNote": "Category referral schedule + WFS pricing: Seller Center",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/walmart-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "tiktok-shop",
+      "platform": "TikTok Shop",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "commissionPct",
+          "label": "Referral commission",
+          "type": "percent",
+          "value": 8,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "~8% most categories",
+          "calculator": "https://www.sellerscalc.com/tiktok-shop-fee-calculator"
+        }
+      ],
+      "officialSource": null,
+      "officialSourceNote": "TikTok Shop Seller Center → fee policy",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/tiktok-shop-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "facebook-marketplace",
+      "platform": "Facebook Marketplace",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "feePct",
+          "label": "Selling fee",
+          "type": "percent",
+          "value": 5,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "5% shipped orders",
+          "calculator": "https://www.sellerscalc.com/facebook-marketplace-fee-calculator"
+        },
+        {
+          "key": "minFee",
+          "label": "Minimum fee",
+          "type": "usd",
+          "value": 0.4,
+          "role": "minimum",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/facebook-marketplace-fee-calculator"
+        }
+      ],
+      "officialSource": null,
+      "officialSourceNote": "Facebook Business Help → selling fees",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/facebook-marketplace-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "mercari",
+      "platform": "Mercari",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "feePct",
+          "label": "Selling fee",
+          "type": "percent",
+          "value": 10,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/mercari-fee-calculator"
+        },
+        {
+          "key": "paymentPct",
+          "label": "Payment processing",
+          "type": "percent",
+          "value": 2.9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/mercari-fee-calculator"
+        },
+        {
+          "key": "paymentFixed",
+          "label": "Processing fixed fee",
+          "type": "usd",
+          "value": 0.5,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/mercari-fee-calculator"
+        }
+      ],
+      "officialSource": null,
+      "officialSourceNote": "Mercari Help Center → fees",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/mercari-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "poshmark",
+      "platform": "Poshmark",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "threshold",
+          "label": "Flat-fee threshold",
+          "type": "usd",
+          "value": 15,
+          "role": "threshold",
+          "payer": "seller",
+          "basis": null,
+          "note": "the flat fee applies below this price, the commission at/above it",
+          "calculator": "https://www.sellerscalc.com/poshmark-fee-calculator"
+        },
+        {
+          "key": "flatFee",
+          "label": "Flat fee (under threshold)",
+          "type": "usd",
+          "value": 2.95,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "orders under the threshold",
+          "calculator": "https://www.sellerscalc.com/poshmark-fee-calculator"
+        },
+        {
+          "key": "commissionPct",
+          "label": "Commission (at/above)",
+          "type": "percent",
+          "value": 20,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "orders at/above the threshold",
+          "calculator": "https://www.sellerscalc.com/poshmark-fee-calculator"
+        }
+      ],
+      "officialSource": "https://poshmark.com/fee_policy",
+      "officialSourceNote": null,
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/poshmark-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "depop",
+      "platform": "Depop",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "feePct",
+          "label": "Selling fee",
+          "type": "percent",
+          "value": 10,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/depop-fee-calculator"
+        },
+        {
+          "key": "paymentPct",
+          "label": "Payment processing",
+          "type": "percent",
+          "value": 3.3,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/depop-fee-calculator"
+        },
+        {
+          "key": "paymentFixed",
+          "label": "Processing fixed fee",
+          "type": "usd",
+          "value": 0.45,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/depop-fee-calculator"
+        }
+      ],
+      "officialSource": null,
+      "officialSourceNote": "Depop Help Centre → fees articles (restructured 2024+; volatile)",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/depop-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "vinted",
+      "platform": "Vinted",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "buyerPct",
+          "label": "Buyer protection",
+          "type": "percent",
+          "value": 5,
+          "role": "charge",
+          "payer": "buyer",
+          "basis": null,
+          "note": "~5% of price",
+          "calculator": "https://www.sellerscalc.com/vinted-fee-calculator"
+        },
+        {
+          "key": "buyerFixed",
+          "label": "Buyer protection fixed",
+          "type": "usd",
+          "value": 0.7,
+          "role": "charge",
+          "payer": "buyer",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/vinted-fee-calculator"
+        }
+      ],
+      "officialSource": null,
+      "officialSourceNote": "Vinted Help → Buyer Protection fee (sellers pay no selling fee)",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/vinted-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "grailed",
+      "platform": "Grailed",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "threshold",
+          "label": "High-tier threshold",
+          "type": "usd",
+          "value": 120,
+          "role": "threshold",
+          "payer": "seller",
+          "basis": null,
+          "note": "the low commission applies below this price, the high one at/above it",
+          "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+        },
+        {
+          "key": "lowPct",
+          "label": "Commission under threshold",
+          "type": "percent",
+          "value": 6,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "sales under the threshold",
+          "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+        },
+        {
+          "key": "lowMin",
+          "label": "Minimum commission (low tier)",
+          "type": "usd",
+          "value": 1.99,
+          "role": "minimum",
+          "payer": "seller",
+          "basis": null,
+          "note": "commission floor on the low tier",
+          "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+        },
+        {
+          "key": "highPct",
+          "label": "Commission at/above threshold",
+          "type": "percent",
+          "value": 9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "sales at/above the threshold",
+          "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+        },
+        {
+          "key": "paymentPct",
+          "label": "Payment processing",
+          "type": "percent",
+          "value": 3.49,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "3.49% domestic, 4.99% intl",
+          "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+        },
+        {
+          "key": "paymentFixed",
+          "label": "Processing fixed fee",
+          "type": "usd",
+          "value": 0.49,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+        }
+      ],
+      "officialSource": "https://support.grailed.com",
+      "officialSourceNote": "Tiered commission since 2026-05-20",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/grailed-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "goat",
+      "platform": "GOAT",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "commissionPct",
+          "label": "Commission",
+          "type": "percent",
+          "value": 9.5,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "9.5% base rate",
+          "calculator": "https://www.sellerscalc.com/goat-fee-calculator"
+        },
+        {
+          "key": "sellerFee",
+          "label": "Seller fee",
+          "type": "usd",
+          "value": 5,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "$5 flat in the US",
+          "calculator": "https://www.sellerscalc.com/goat-fee-calculator"
+        },
+        {
+          "key": "cashoutPct",
+          "label": "Cash-out fee",
+          "type": "percent",
+          "value": 2.9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "2.9% of withdrawal",
+          "calculator": "https://www.sellerscalc.com/goat-fee-calculator"
+        }
+      ],
+      "officialSource": null,
+      "officialSourceNote": "GOAT app → seller terms / fees FAQ",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/goat-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "stockx",
+      "platform": "StockX",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "transactionPct",
+          "label": "Transaction fee",
+          "type": "percent",
+          "value": 9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "9% at Level 1",
+          "calculator": "https://www.sellerscalc.com/stockx-fee-calculator"
+        },
+        {
+          "key": "paymentPct",
+          "label": "Payment processing",
+          "type": "percent",
+          "value": 3,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "3% standard",
+          "calculator": "https://www.sellerscalc.com/stockx-fee-calculator"
+        }
+      ],
+      "officialSource": null,
+      "officialSourceNote": "stockx.com → Help → selling fees (9% is Level 1; drops with volume)",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/stockx-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "whatnot",
+      "platform": "Whatnot",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "commissionPct",
+          "label": "Commission",
+          "type": "percent",
+          "value": 8,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "8% most; 5% electronics, 4% coins",
+          "calculator": "https://www.sellerscalc.com/whatnot-fee-calculator"
+        },
+        {
+          "key": "paymentPct",
+          "label": "Payment processing",
+          "type": "percent",
+          "value": 2.9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/whatnot-fee-calculator"
+        },
+        {
+          "key": "paymentFixed",
+          "label": "Processing fixed fee",
+          "type": "usd",
+          "value": 0.3,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/whatnot-fee-calculator"
+        }
+      ],
+      "officialSource": null,
+      "officialSourceNote": "Whatnot Help Center → seller fees",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/whatnot-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "reverb",
+      "platform": "Reverb",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "sellingPct",
+          "label": "Selling fee",
+          "type": "percent",
+          "value": 5,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "of item + shipping",
+          "calculator": "https://www.sellerscalc.com/reverb-fee-calculator"
+        },
+        {
+          "key": "minSellingFee",
+          "label": "Selling fee minimum",
+          "type": "usd",
+          "value": 0.5,
+          "role": "minimum",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/reverb-fee-calculator"
+        },
+        {
+          "key": "maxSellingFee",
+          "label": "Selling fee cap",
+          "type": "usd",
+          "value": 500,
+          "role": "cap",
+          "payer": "seller",
+          "basis": null,
+          "note": "the selling fee never exceeds this amount",
+          "calculator": "https://www.sellerscalc.com/reverb-fee-calculator"
+        },
+        {
+          "key": "paymentPct",
+          "label": "Payment processing",
+          "type": "percent",
+          "value": 3.19,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "2.99% for Preferred Sellers",
+          "calculator": "https://www.sellerscalc.com/reverb-fee-calculator"
+        },
+        {
+          "key": "paymentFixed",
+          "label": "Processing fixed fee",
+          "type": "usd",
+          "value": 0.49,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/reverb-fee-calculator"
+        }
+      ],
+      "officialSource": "https://reverb.com/selling/selling-fees",
+      "officialSourceNote": null,
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/reverb-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "offerup",
+      "platform": "OfferUp",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "feePct",
+          "label": "Service fee (shipped)",
+          "type": "percent",
+          "value": 12.9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "shipped orders only; local in-person sales are free",
+          "calculator": "https://www.sellerscalc.com/offerup-fee-calculator"
+        },
+        {
+          "key": "minFee",
+          "label": "Minimum fee",
+          "type": "usd",
+          "value": 1.99,
+          "role": "minimum",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/offerup-fee-calculator"
+        }
+      ],
+      "officialSource": null,
+      "officialSourceNote": "OfferUp Help → posting & selling fees (shipped orders only; local sales are free)",
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/offerup-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "gumroad",
+      "platform": "Gumroad",
+      "kind": "marketplace",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "feePct",
+          "label": "Gumroad fee",
+          "type": "percent",
+          "value": 10,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/gumroad-fee-calculator"
+        },
+        {
+          "key": "fixedFee",
+          "label": "Fixed fee per sale",
+          "type": "usd",
+          "value": 0.5,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/gumroad-fee-calculator"
+        }
+      ],
+      "officialSource": "https://gumroad.com/pricing",
+      "officialSourceNote": null,
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/gumroad-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "paypal",
+      "platform": "PayPal",
+      "kind": "payments",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "feePct",
+          "label": "Fee rate",
+          "type": "percent",
+          "value": 3.49,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "3.49% standard",
+          "calculator": "https://www.sellerscalc.com/paypal-fee-calculator"
+        },
+        {
+          "key": "fixedFee",
+          "label": "Fixed fee",
+          "type": "usd",
+          "value": 0.49,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/paypal-fee-calculator"
+        }
+      ],
+      "officialSource": "https://www.paypal.com/us/business/paypal-business-fees",
+      "officialSourceNote": null,
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/paypal-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "stripe",
+      "platform": "Stripe",
+      "kind": "payments",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "feePct",
+          "label": "Fee rate",
+          "type": "percent",
+          "value": 2.9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "2.9% standard",
+          "calculator": "https://www.sellerscalc.com/stripe-fee-calculator"
+        },
+        {
+          "key": "fixedFee",
+          "label": "Fixed fee",
+          "type": "usd",
+          "value": 0.3,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/stripe-fee-calculator"
+        }
+      ],
+      "officialSource": "https://stripe.com/pricing",
+      "officialSourceNote": null,
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/stripe-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "square",
+      "platform": "Square",
+      "kind": "payments",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "feePct",
+          "label": "Fee rate",
+          "type": "percent",
+          "value": 2.9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "2.9% online",
+          "calculator": "https://www.sellerscalc.com/square-fee-calculator"
+        },
+        {
+          "key": "fixedFee",
+          "label": "Fixed fee",
+          "type": "usd",
+          "value": 0.3,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/square-fee-calculator"
+        }
+      ],
+      "officialSource": "https://squareup.com/us/en/payments/our-fees",
+      "officialSourceNote": null,
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/square-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    },
+    {
+      "id": "shopify",
+      "platform": "Shopify Payments",
+      "kind": "payments",
+      "country": "US",
+      "currency": "USD",
+      "fees": [
+        {
+          "key": "processingPct",
+          "label": "Processing rate",
+          "type": "percent",
+          "value": 2.9,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": "2.9% Basic plan",
+          "calculator": "https://www.sellerscalc.com/shopify-fee-calculator"
+        },
+        {
+          "key": "fixedFee",
+          "label": "Fixed fee",
+          "type": "usd",
+          "value": 0.3,
+          "role": "charge",
+          "payer": "seller",
+          "basis": null,
+          "note": null,
+          "calculator": "https://www.sellerscalc.com/shopify-fee-calculator"
+        }
+      ],
+      "officialSource": "https://www.shopify.com/pricing",
+      "officialSourceNote": null,
+      "lastReviewed": "2026-07-30",
+      "calculators": [
+        "https://www.sellerscalc.com/shopify-fee-calculator"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution": {
+        "required": true,
+        "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+        "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+        "url": "https://www.sellerscalc.com"
+      },
+      "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+    }
+  ]
+}

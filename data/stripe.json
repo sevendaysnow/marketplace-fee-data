@@ -1,0 +1,48 @@
+{
+  "id": "stripe",
+  "platform": "Stripe",
+  "kind": "payments",
+  "country": "US",
+  "currency": "USD",
+  "fees": [
+    {
+      "key": "feePct",
+      "label": "Fee rate",
+      "type": "percent",
+      "value": 2.9,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": "2.9% standard",
+      "calculator": "https://www.sellerscalc.com/stripe-fee-calculator"
+    },
+    {
+      "key": "fixedFee",
+      "label": "Fixed fee",
+      "type": "usd",
+      "value": 0.3,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/stripe-fee-calculator"
+    }
+  ],
+  "officialSource": "https://stripe.com/pricing",
+  "officialSourceNote": null,
+  "lastReviewed": "2026-07-30",
+  "calculators": [
+    "https://www.sellerscalc.com/stripe-fee-calculator"
+  ],
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": {
+    "required": true,
+    "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+    "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+    "url": "https://www.sellerscalc.com"
+  },
+  "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+}

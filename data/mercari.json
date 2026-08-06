@@ -1,0 +1,59 @@
+{
+  "id": "mercari",
+  "platform": "Mercari",
+  "kind": "marketplace",
+  "country": "US",
+  "currency": "USD",
+  "fees": [
+    {
+      "key": "feePct",
+      "label": "Selling fee",
+      "type": "percent",
+      "value": 10,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/mercari-fee-calculator"
+    },
+    {
+      "key": "paymentPct",
+      "label": "Payment processing",
+      "type": "percent",
+      "value": 2.9,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/mercari-fee-calculator"
+    },
+    {
+      "key": "paymentFixed",
+      "label": "Processing fixed fee",
+      "type": "usd",
+      "value": 0.5,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/mercari-fee-calculator"
+    }
+  ],
+  "officialSource": null,
+  "officialSourceNote": "Mercari Help Center → fees",
+  "lastReviewed": "2026-07-30",
+  "calculators": [
+    "https://www.sellerscalc.com/mercari-fee-calculator"
+  ],
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": {
+    "required": true,
+    "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+    "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+    "url": "https://www.sellerscalc.com"
+  },
+  "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+}

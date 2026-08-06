@@ -1,0 +1,92 @@
+{
+  "id": "grailed",
+  "platform": "Grailed",
+  "kind": "marketplace",
+  "country": "US",
+  "currency": "USD",
+  "fees": [
+    {
+      "key": "threshold",
+      "label": "High-tier threshold",
+      "type": "usd",
+      "value": 120,
+      "role": "threshold",
+      "payer": "seller",
+      "basis": null,
+      "note": "the low commission applies below this price, the high one at/above it",
+      "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+    },
+    {
+      "key": "lowPct",
+      "label": "Commission under threshold",
+      "type": "percent",
+      "value": 6,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": "sales under the threshold",
+      "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+    },
+    {
+      "key": "lowMin",
+      "label": "Minimum commission (low tier)",
+      "type": "usd",
+      "value": 1.99,
+      "role": "minimum",
+      "payer": "seller",
+      "basis": null,
+      "note": "commission floor on the low tier",
+      "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+    },
+    {
+      "key": "highPct",
+      "label": "Commission at/above threshold",
+      "type": "percent",
+      "value": 9,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": "sales at/above the threshold",
+      "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+    },
+    {
+      "key": "paymentPct",
+      "label": "Payment processing",
+      "type": "percent",
+      "value": 3.49,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": "3.49% domestic, 4.99% intl",
+      "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+    },
+    {
+      "key": "paymentFixed",
+      "label": "Processing fixed fee",
+      "type": "usd",
+      "value": 0.49,
+      "role": "charge",
+      "payer": "seller",
+      "basis": null,
+      "note": null,
+      "calculator": "https://www.sellerscalc.com/grailed-fee-calculator"
+    }
+  ],
+  "officialSource": "https://support.grailed.com",
+  "officialSourceNote": "Tiered commission since 2026-05-20",
+  "lastReviewed": "2026-07-30",
+  "calculators": [
+    "https://www.sellerscalc.com/grailed-fee-calculator"
+  ],
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": {
+    "required": true,
+    "text": "Fee data by SellersCalc (https://www.sellerscalc.com)",
+    "html": "Fee data by <a href=\"https://www.sellerscalc.com\">SellersCalc</a>",
+    "url": "https://www.sellerscalc.com"
+  },
+  "disclaimer": "Typical published US rates; many platforms vary fees by category, tier or volume, and revise schedules without notice. Verify against officialSource before any financial decision. Estimates only."
+}
